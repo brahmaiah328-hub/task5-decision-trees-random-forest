@@ -1,0 +1,33 @@
+digraph Tree {
+node [shape=box, style="filled", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label="Sex_male <= 0.5\ngini = 0.418\nsamples = 460\nvalue = [323, 137]\nclass = Died", fillcolor="#f0b68d"] ;
+1 [label="Pclass <= 2.5\ngini = 0.432\nsamples = 136\nvalue = [43, 93]\nclass = Survived", fillcolor="#95caf1"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label="SibSp <= 0.5\ngini = 0.165\nsamples = 44\nvalue = [4, 40]\nclass = Survived", fillcolor="#4da7e8"] ;
+1 -> 2 ;
+3 [label="gini = 0.059\nsamples = 33\nvalue = [1, 32]\nclass = Survived", fillcolor="#3fa0e6"] ;
+2 -> 3 ;
+4 [label="gini = 0.397\nsamples = 11\nvalue = [3, 8]\nclass = Survived", fillcolor="#83c2ef"] ;
+2 -> 4 ;
+5 [label="Embarked_S <= 0.5\ngini = 0.488\nsamples = 92\nvalue = [39, 53]\nclass = Survived", fillcolor="#cbe5f8"] ;
+1 -> 5 ;
+6 [label="gini = 0.387\nsamples = 42\nvalue = [11, 31]\nclass = Survived", fillcolor="#7fc0ee"] ;
+5 -> 6 ;
+7 [label="gini = 0.493\nsamples = 50\nvalue = [28.0, 22.0]\nclass = Died", fillcolor="#f9e4d5"] ;
+5 -> 7 ;
+8 [label="Pclass <= 1.5\ngini = 0.235\nsamples = 324\nvalue = [280, 44]\nclass = Died", fillcolor="#e99558"] ;
+0 -> 8 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+9 [label="Fare <= -0.122\ngini = 0.5\nsamples = 28\nvalue = [14, 14]\nclass = Died", fillcolor="#ffffff"] ;
+8 -> 9 ;
+10 [label="gini = 0.0\nsamples = 6\nvalue = [6, 0]\nclass = Died", fillcolor="#e58139"] ;
+9 -> 10 ;
+11 [label="gini = 0.463\nsamples = 22\nvalue = [8, 14]\nclass = Survived", fillcolor="#aad5f4"] ;
+9 -> 11 ;
+12 [label="Age <= -1.219\ngini = 0.182\nsamples = 296\nvalue = [266, 30]\nclass = Died", fillcolor="#e88f4f"] ;
+8 -> 12 ;
+13 [label="gini = 0.48\nsamples = 5\nvalue = [2, 3]\nclass = Survived", fillcolor="#bddef6"] ;
+12 -> 13 ;
+14 [label="gini = 0.168\nsamples = 291\nvalue = [264, 27]\nclass = Died", fillcolor="#e88e4d"] ;
+12 -> 14 ;
+}
